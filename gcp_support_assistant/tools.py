@@ -18,6 +18,7 @@ def get_mcp_tools():
         "Content-Type": "application/json",
         "Accept": "application/json"
     }
+    timeout=30
 
     logging_tools = MCPToolset(
         connection_params=StreamableHTTPConnectionParams(
@@ -34,5 +35,6 @@ def get_mcp_tools():
             timeout=30 # Set this explicitly
         )
     )
+    timeout=30
 
     return [logging_tools, knowledge_tools]
